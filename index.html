@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="dashboard.css">
+    <title>Facebook | Dashboard</title>
+</head>
+
+<body>
+    <div class="container">
+        <header class="dashboard-header">
+            <div class="header-left">
+                <img src="../assets/fblogo.avif" alt="">
+                <div class="search-input">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search Facebook">
+                </div>
+            </div>
+
+            <div class="header-center">
+                <div>
+                    <i class="fa-solid fa-house"></i>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-users"></i>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-people-roof"></i>
+                </div>
+            </div>
+
+            <div class="header-right">
+                <button>Find Friends</button>
+
+                <div class="header-right-icons">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+
+                <div class="header-right-icons">
+                    <i class="fa-brands fa-facebook-messenger"></i>
+                </div>
+
+                <div class="header-right-icons">
+                    <i class="fa-solid fa-bell"></i>
+                </div>
+
+                <div class="user-profile">
+                    <i class="fa-regular fa-user"></i>
+
+                    <div class="profile-arrow">
+                        <i class="fa-solid fa-angle-down"></i>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="main">
+            <div class="left-sidebar">
+                <div>
+                    <div class="user-profile">
+                        <i class="fa-regular fa-user"></i>
+                    </div>
+                    Kevin Parker
+                </div>
+                <div>
+                    <i class="fa-brands fa-meta"></i>
+                    Meta AI
+                </div>
+                <div>
+                    <i class="fa-solid fa-user-group"></i>
+                    Friends
+                </div>
+            </div>
+
+            <div class="center-layout">
+                <div class="posts-container">
+
+                    <!-- Create post -->
+                    <div class="create-post">
+                        <div class="user-profile">
+                            <i class="fa-regular fa-user"></i>
+                        </div>
+
+                        <button class="post-button">
+                            What's on your mind, Kevin?
+                        </button>
+
+                        <div class="create-post-icons">
+                            <div>
+                                <i class="fa-solid fa-video"></i>
+                            </div>
+                            <div>
+                                <i class="fa-regular fa-images"></i>
+                            </div>
+                            <div>
+                                <i class="fa-regular fa-face-smile"></i>
+                            </div>
+                        </div>
+
+
+                    </div>
+
+                    <!-- Stories -->
+
+                    <div class="story-container" id="story-container">
+                        <!-- Create Story -->
+                        <!-- <a href="#">
+                            
+                        </a> -->
+
+                        <!-- Stories -->
+
+                    </div>
+
+
+                    <div class="post-container" id="post-container">
+                        <div class="post">
+                            <div class="post-header">
+                                <div class="profile-content">
+                                    <div class="profile-pic">
+                                        <img src="https://img.freepik.com/free-photo/beautiful-lady-with-american-flag_23-2147817430.jpg"
+                                            alt="">
+                                    </div>
+                                    <div class="post-user-detail">
+                                        <p id="name">Kendra Smith</p>
+                                        <p>3 june, 2025 7:00am</p>
+                                    </div>
+                                </div>
+                                <div class="post-icons">
+                                    <i class="fa-solid fa-ellipsis"></i>
+                                    <i class="fa-solid fa-xmark"></i>
+                                </div>
+                            </div>
+                            <div class="post-caption">
+                                <p id="para">Wrapped in the colors of freedom, this moment captures more than just a
+                                    smile—it reflects pride, strength, and the spirit of a nation. Standing under the
+                                    open sky with the American flag flowing freely, it’s a reminder of the courage,
+                                    unity, and history that shape every heartbeat of this land. Every star and stripe
+                                    tells a story of resilience, dreams, and the journey toward a better future.
+
+                                    </p>
+                                <a href="Javascript:void(0)" id="expand" onclick="expand()">see more</a>
+
+                            </div>
+                            <div class="post-image">
+                                <img src="https://img.freepik.com/free-photo/country-patriotism-independence-day-people-concept-happy-smiling-young-woman-white-dress-with-national-american-flag_1391-683.jpg?semt=ais_hybrid&w=740&q=80"
+                                    alt="">
+                            </div>
+                            <div class="post-reactions">
+                                <div>
+                                    <i class="fa-solid fa-thumbs-up"></i>
+                                    <i class="fa-regular fa-face-grin-beam-sweat"></i>
+                                    <p>102</p>
+                                </div>
+                                <div>
+                                    <p>32 comments</p>
+                                    <p>8 share</p>
+                                </div>
+                            </div>
+                            <div class="post-footer">
+                                <div>
+                                    <i class="fa-regular fa-thumbs-up"></i> Like
+                                </div>
+                                <div>
+                                    <i class="fa-regular fa-comment"></i> Comment
+                                </div>
+                                <div>
+                                    <i class="fa-regular fa-share-from-square"></i> Share
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="chats">right</div>
+
+        </div>
+    </div>
+
+    <script src="/authentication/authentication.js"></script>
+    <script src="dashboard.js"></script>
+</body>
+
+</html>
